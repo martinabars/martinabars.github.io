@@ -5,8 +5,7 @@ layout: default
 ## Martina Bars
  
 Cybersecurity Engineering master's student at the Polytechnic University of Turin, with experience in the Security Operations Center of the European Central Bank. Based in Munich.
- 
-[GitHub profile](https://github.com/martinabars)
+
  
 ## Education
  
