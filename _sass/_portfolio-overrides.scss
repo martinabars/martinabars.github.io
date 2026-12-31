@@ -281,9 +281,8 @@ ul li::marker {
 }
 
 #main_content ul li {
-  column-gap: 0.75rem;
-  display: grid;
-  grid-template-columns: 5px minmax(0, 1fr);
+  padding-left: calc(5px + 0.75rem);
+  position: relative;
 }
 
 #main_content ul li::before {
@@ -291,7 +290,9 @@ ul li::marker {
   border-radius: 50%;
   content: "";
   height: 5px;
-  margin-top: 0.72em;
+  left: 0;
+  position: absolute;
+  top: 0.72em;
   width: 5px;
 }
 
