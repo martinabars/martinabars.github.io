@@ -88,6 +88,10 @@ header h2 {
 }
 
 header #downloads {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   grid-area: links;
   justify-self: end;
   margin: 0;
@@ -136,8 +140,8 @@ a:focus-visible {
   opacity: 0.8;
 }
 
-.btn-linkedin,
-.btn-github {
+#downloads .btn-linkedin,
+#downloads .btn-github {
   align-items: center;
   display: inline-flex;
   height: 40px;
