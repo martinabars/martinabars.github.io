@@ -14,6 +14,18 @@ body {
   line-height: 1.6;
 }
 
+.container {
+  box-sizing: border-box;
+  width: calc(100% - 48px);
+  max-width: 900px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: calc(100% - 80px);
+  }
+}
+
 h1,
 h2,
 h3,
@@ -31,13 +43,32 @@ h6 {
 header {
   background: transparent;
   border-bottom: 1px solid var(--color-border);
+  margin-bottom: 32px;
+  padding: 18px 0 16px;
+}
+
+header > .container {
+  align-items: center;
+  column-gap: 32px;
+  display: grid;
+  grid-template-areas:
+    "title links"
+    "subtitle links";
+  grid-template-columns: minmax(0, 1fr) auto;
 }
 
 header h1 {
   color: var(--color-text);
   font-family: "Geist", sans-serif;
   letter-spacing: normal;
+  line-height: 1.2;
+  margin: 0;
   text-shadow: none;
+}
+
+header #a-title {
+  grid-area: title;
+  justify-self: start;
 }
 
 header h1::before {
@@ -50,7 +81,16 @@ header h2,
 }
 
 header h2 {
+  font-size: 16px;
   font-weight: 400;
+  grid-area: subtitle;
+  margin: 4px 0 0;
+}
+
+header #downloads {
+  grid-area: links;
+  justify-self: end;
+  margin: 0;
 }
 
 a {
@@ -77,6 +117,23 @@ a:focus-visible {
 .btn:hover {
   background: rgba(138, 180, 232, 0.08);
   border-color: var(--color-accent);
+}
+
+.btn-github {
+  background: rgba(138, 180, 232, 0.06);
+  border-color: rgba(138, 180, 232, 0.45);
+  color: var(--color-accent);
+}
+
+.btn-github:hover {
+  background: rgba(138, 180, 232, 0.14);
+  border-color: var(--color-accent);
+  color: var(--color-text);
+}
+
+.btn-github .icon {
+  filter: brightness(0) invert(1);
+  opacity: 0.8;
 }
 
 blockquote {
@@ -171,8 +228,65 @@ ul li::marker {
   color: var(--color-accent);
 }
 
+#main_content {
+  max-width: 900px;
+}
+
+#main_content p {
+  max-width: 72ch;
+  margin: 0 0 1.25rem;
+}
+
+#main_content h1,
+#main_content h2,
+#main_content h3,
+#main_content h4,
+#main_content h5,
+#main_content h6 {
+  margin-bottom: 0.75rem;
+}
+
+#main_content h1 {
+  margin-top: 0;
+}
+
+#main_content h2 {
+  margin-top: 2.75rem;
+}
+
+#main_content h3,
+#main_content h4,
+#main_content h5,
+#main_content h6 {
+  margin-top: 1.75rem;
+}
+
+#main_content > :first-child {
+  margin-top: 0;
+}
+
+#main_content li {
+  line-height: 1.6;
+  margin-bottom: 0.35rem;
+}
+
 th,
 hr {
   border-color: var(--color-border);
   border-bottom-style: solid;
+}
+
+@media (max-width: 600px) {
+  header > .container {
+    grid-template-areas:
+      "title"
+      "subtitle"
+      "links";
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  header #downloads {
+    justify-self: start;
+    margin-top: 14px;
+  }
 }
