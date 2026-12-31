@@ -123,15 +123,27 @@ a:focus-visible {
   border-color: var(--color-accent);
 }
 
+.btn-linkedin {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-background);
+}
+
+.btn-linkedin:hover {
+  background: #a2c5f3;
+  border-color: #a2c5f3;
+  color: var(--color-background);
+}
+
 .btn-github {
-  background: rgba(138, 180, 232, 0.06);
-  border-color: rgba(138, 180, 232, 0.45);
-  color: var(--color-accent);
+  background: transparent;
+  border-color: var(--color-border);
+  color: var(--color-secondary);
 }
 
 .btn-github:hover {
-  background: rgba(138, 180, 232, 0.14);
-  border-color: var(--color-accent);
+  background: rgba(229, 237, 247, 0.06);
+  border-color: var(--color-border);
   color: var(--color-text);
 }
 
@@ -161,6 +173,10 @@ a:focus-visible {
   font-weight: 700;
   letter-spacing: -0.06em;
   line-height: 1;
+}
+
+.btn-linkedin .icon-linkedin {
+  color: var(--color-background);
 }
 
 blockquote {
