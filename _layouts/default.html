@@ -31,7 +31,7 @@
     </header>
 
     <div class="container">
-      <section id="main_content">
+      <section id="main_content"{% if page.url == "/" %} class="home-content"{% endif %}>
         {{ content }}
       </section>
     </div>
