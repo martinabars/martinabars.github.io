@@ -1,39 +1,44 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
-    <meta charset='utf-8'>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
-
-{% seo %}
+    {% seo %}
   </head>
-
   <body>
-
-    <header>
-      <div class="container">
-        <a id="a-title" href="{{ '/' | relative_url }}">
-          <h1>{{ site.title | default: site.github.repository_name }}</h1>
-        </a>
-        <h2>{{ site.description | default: site.github.project_tagline }}</h2>
-
-        <section id="downloads">
-          {% if site.show_downloads %}
-            <a href="{{ site.github.zip_url }}" class="btn">Download as .zip</a>
-            <a href="{{ site.github.tar_url }}" class="btn">Download as .tar.gz</a>
-          {% endif %}
-          <a href="https://www.linkedin.com/in/martina-bars" class="btn btn-linkedin" aria-label="LinkedIn profile"><span class="icon-linkedin" aria-hidden="true">in</span></a>
-          <a href="https://github.com/martinabars" class="btn btn-github" aria-label="GitHub repository"><span class="icon"></span></a>
-        </section>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="publication-shell">
+      <div class="publication-masthead">
+        <a href="{{ '/' | relative_url }}">THE UNOFFICIAL MANUAL · MARTINA BARS</a>
+        <span>{{ page.running_label | default: "VOL. 1 · JAN 2027" }}</span>
       </div>
-    </header>
 
-    <div class="container">
-      <section id="main_content"{% if page.url == "/" %} class="home-content"{% endif %}>
+      <nav class="publication-nav" aria-label="Main navigation">
+        <div class="publication-nav-links">
+          <a href="{{ '/' | relative_url }}">01 Cover</a>
+          <a href="{{ '/manual/' | relative_url }}">02 Manual</a>
+          <a href="{{ '/previous-versions/' | relative_url }}">03 Previous versions</a>
+          <a href="{{ '/case-studies/' | relative_url }}">04 Case studies</a>
+          <a href="{{ '/equipment/' | relative_url }}">05 Equipment</a>
+          <a href="{{ '/last-page/' | relative_url }}">06 Last page</a>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">
+          Dark theme
+        </button>
+      </nav>
+
+      <main id="main-content" class="page-content {{ page.page_class }}">
         {{ content }}
-      </section>
+      </main>
+
+      <footer class="publication-footer">
+        <span>THE UNOFFICIAL MANUAL · MARTINA BARS</span>
+        <a href="{{ '/' | relative_url }}">Return to cover ↑</a>
+      </footer>
     </div>
+    <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}" defer></script>
   </body>
 </html>
