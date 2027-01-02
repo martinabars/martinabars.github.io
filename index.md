@@ -12,12 +12,7 @@ running_label: VOL. 1 · ISSUE 01 · JAN 2027
         <span class="red-phrase">Both protocols</span>
         <span>and people.</span>
       </h1>
-      <div class="approval-stamp" aria-label="Approved by Martina">
-        <span>Approved</span>
-        <small>* by Martina</small>
-      </div>
       <p class="cover-intro">Martina Bars is a cybersecurity engineer with a background in enterprise security, automotive security and academic research. This is her unofficial manual: read it before operating.</p>
-      <p class="margin-note cover-note">(yes, that's the joke. Please laugh politely.)</p>
       <div class="cover-actions">
         <a class="primary-action" href="{{ '/manual/' | relative_url }}">Read the manual →</a>
         <a href="{{ '/cv.html' | relative_url }}">CV ↓</a>
@@ -52,7 +47,6 @@ running_label: VOL. 1 · ISSUE 01 · JAN 2027
         <text x="145" y="341">CLEAN bus</text>
         <text class="person-label" x="305" y="316">recruiter</text>
       </svg>
-      <figcaption>fig. 1. a network. Round = people. Italic = protocols.</figcaption>
     </figure>
   </div>
 
